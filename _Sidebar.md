@@ -2,3 +2,4 @@
 - [快速开始 / Quick Start](快速开始-Quick-Start)
 - [部署与安全 / Deployment & Security](部署与安全-Deployment-and-Security)
 - [常见问题 / FAQ](常见问题-FAQ)
+- [更新日志索引 / Release Notes Index](更新日志索引-Release-Notes-Index)
